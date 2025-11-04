@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="253dp"
+        android:layout_height="170dp"
+        android:layout_weight="1"
+        android:src="@drawable/logo_calculadora"/>
+
+    <TextView
+        android:id="@+id/REFimc"
+        android:layout_width="348dp"
+        android:layout_height="68dp"
+        android:text="CalculadoraIMC"
+        android:textAlignment="center"
+        android:textSize="30sp" />
+
+    <TextView
+        android:id="@+id/RefAltura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/rotuloAltura"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/RecebeAltura"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="numberDecimal"  android:hint="@string/hintAltura" />
+
+    <TextView
+        android:id="@+id/RefPeso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/rotuloPeso"
+        android:textSize="20sp" />
+
+    <EditText
+        android:id="@+id/RecebePeso"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:inputType="numberDecimal"  android:hint="@string/hintPeso" />
+<!--    <TextView-->
+<!--        android:id="@+id/RefResult"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:text="@string/rotuloResultado"-->
+<!--        android:textSize="20sp" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/RetornaResultado"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:ems="10"-->
+<!--        android:inputType="text" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/tvResultado"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="wrap_content" />-->
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/BTNcalc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#687EEF"
+        android:text="@string/btnCalc"
+        android:typeface="serif"
+        app:cornerRadius="20dp" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/BTNlimpar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="#687EEF"
+        android:text="@string/btnLimpar"
+        android:typeface="serif"
+        app:cornerRadius="20dp" />
+
+</LinearLayout>
